@@ -109,9 +109,7 @@ resource "aws_autoscaling_group" "web_asg" {
       instance_warmup = 120
     }
 
-    triggers = [
-      "launch_template"
-    ]
+    
   }
 
   #################################################

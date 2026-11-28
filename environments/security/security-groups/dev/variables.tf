@@ -3,11 +3,11 @@ variable "sg_name" {
 }
 
 #variable "vpc_id" {
- #  type = string
+#  type = string
 #}
 
 variable "environment" {
-    type = string
+  type = string
 }
 
 variable "aws_region" {

@@ -11,5 +11,5 @@ module "launch_template" {
   aws_region = var.aws_region
 
   # TEMPORARY VALUE
-  ec2_security_group_id = "sg-0d6d2d260bf9e1e6c"
+  ec2_security_group_id = data.terraform_remote_state.sg_backend.outputs.sg_id
 }

@@ -14,6 +14,8 @@
         },
         "StringLike": {
           "token.actions.githubusercontent.com:sub": [
+            "repo:${github_owner}@*/${github_repository}@*:ref:refs/heads/${github_branch}",
+            "repo:${github_owner}@*/${github_repository}@*:environment:${github_environment}",
             "repo:${github_owner}/${github_repository}:ref:refs/heads/${github_branch}",
             "repo:${github_owner}/${github_repository}:environment:${github_environment}"
           ]

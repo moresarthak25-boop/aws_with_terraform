@@ -1,6 +1,6 @@
 variable "instance_ami_id" {
   type = string
-  
+
 }
 
 variable "instance_type" {
@@ -14,15 +14,15 @@ variable "instance_type" {
 
 # }
 variable "environment" {
-  type = string
+  type    = string
   default = "dev"
 }
 
 
 variable "associate_public_ip_address" {
-  type = bool
+  type    = bool
   default = true
 }
 variable "aws_region" {
-  
+
 }

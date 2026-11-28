@@ -34,8 +34,6 @@ variable "project_name" {
 variable "instance_type" {
 
   type = string
-
-  default = "t2.micro"
 }
 
 variable "key_name" {
@@ -62,7 +60,3 @@ variable "desired_capacity" {
   type = number
 }
 
-variable "domain_name" {
-
-  type = string
-}

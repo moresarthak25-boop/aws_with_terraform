@@ -10,7 +10,7 @@ resource "aws_lb_target_group" "web_tg" {
   target_type = "instance"
 
   # REPLACE WITH YOUR ACTUAL VPC ID
-  vpc_id = "vpc-0b96bfd6d88e39c14"
+  vpc_id = var.vpc_id
 
   health_check {
     enabled             = true

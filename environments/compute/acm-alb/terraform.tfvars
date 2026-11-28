@@ -17,4 +17,4 @@ project_name = "production-eks-platform"
 domain_name = "*.sarthak.store"
 
 root_domain = "sarthak.store"
-aws_region = "ap-south-1"
+aws_region  = "ap-south-1"

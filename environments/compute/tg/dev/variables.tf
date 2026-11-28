@@ -77,5 +77,5 @@ variable "unhealthy_threshold" {
 
 
 variable "aws_region" {
-  
+
 }

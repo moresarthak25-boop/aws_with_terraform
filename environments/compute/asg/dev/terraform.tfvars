@@ -21,3 +21,7 @@ min_size = 2
 max_size = 4
 
 desired_capacity = 3
+
+key_name = "new-b2-mumbai"
+
+instance_type = "t2.micro"

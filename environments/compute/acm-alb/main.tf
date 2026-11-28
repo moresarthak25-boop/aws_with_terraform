@@ -23,8 +23,8 @@ module "acm" {
     var.root_domain
   ]
 
-  hosted_zone_id = "Z084123ABCXYZ456DEF"
+  hosted_zone_id = "Z085032027FET0B8HEZ0F"
 
   common_tags = local.common_tags
-  aws_region = var.aws_region
+  aws_region  = var.aws_region
 }
