@@ -1,13 +1,13 @@
 variable "instance_ami_id" {
     type = string 
-    default = "ami-01a00762f46d584a1"
+    default = "ami-0fc046003f946a104"
 
 }
 
 variable "subnet_id" {
     type = string
-    # default = "subnet-0c3c23730218354a8"
-    default = "subnet-0147f31652d7b53e0"
+    # default = "subnet-08c55491953ad4d89"
+    default = "subnet-0335f7ae394e89951"
 }
 
 variable "instance_type" {
@@ -24,6 +24,7 @@ variable "environment" {
  #   type = number
   #  default = 1
 #}
+
 variable "public_ip" {
     type = bool
     default = true

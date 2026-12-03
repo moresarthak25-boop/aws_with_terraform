@@ -9,16 +9,17 @@ terraform {
 
 # Configure the AWS Provider
 provider "aws" {
-  region = "ap-southeast-2"
+  region = "ap-south-1"
 }
 
 resource "aws_instance" "example" {
-  ami           = "ami-02a81e6fef210ed9e"
+  count         = 2
+  ami           = "ami-0fc046003f946a104"
   instance_type = "t3.micro"
-  subnet_id     = "subnet-0c6a0b5fae3d3cb86"
+  subnet_id     = "subnet-05d0f982fb214b988"
 
   tags = {
-    Name = "tf.instance"
+    Name = "terraform.instance"
   }
 }
 

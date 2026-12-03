@@ -19,7 +19,6 @@ output "private_dns" {
 }
 
 output "instance_id" {
-    description = "this is for the aws  ec2 instance  instance id"
-    value = aws_instance.web-app
+  description = "EC2 Instance ID"
+  value       = aws_instance.web-app.id
 }
-

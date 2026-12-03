@@ -2,7 +2,7 @@ data "terraform_remote_state" "vpc_backend" {
   backend = "s3"
 
   config = {
-    bucket = "terraform-s3-bucket-02-sarthak"
+    bucket = "terraform-s3-bucket-02-m"
     key    = "Network/fctp/dev/vpc/terraform.tfstate"
     region = "ap-south-1"
   }
@@ -12,7 +12,7 @@ data "terraform_remote_state" "sg_backend" {
   backend = "s3"
 
   config = {
-    bucket = "terraform-s3-bucket-02-sarthak"
+    bucket = "terraform-s3-bucket-02-m"
     key    = "security/fctp/dev/ec2/terraform.tfstate"
     region = "ap-south-1"
   }
@@ -22,7 +22,7 @@ data "terraform_remote_state" "tg_backend" {
   backend = "s3"
 
   config = {
-    bucket = "terraform-s3-bucket-02-sarthak"
+    bucket = "terraform-s3-bucket-02-m"
     key    = "compute/fctp/dev/tg/terraform.tfstate"
     region = "ap-south-1"
   }
@@ -32,7 +32,7 @@ data "terraform_remote_state" "acm_backend" {
   backend = "s3"
 
   config = {
-    bucket = "terraform-s3-bucket-02-sarthak"
+    bucket = "terraform-s3-bucket-02-m"
     key    = "security/fctp/acm-alb/terraform.tfstate"
     region = "ap-south-1"
   }

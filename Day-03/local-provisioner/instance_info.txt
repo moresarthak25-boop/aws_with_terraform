@@ -1,1 +1,2 @@
 The instance 3.109.186.24 is now running 
+The instance 13.206.206.30 is now running 

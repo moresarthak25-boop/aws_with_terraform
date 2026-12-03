@@ -1,31 +1,20 @@
 variable "instance_ami_id" {
-    type = string 
-    
-
+  type = string
 }
 
 variable "subnet_id" {
-    type = string
-   
-   
+  type = string
 }
 
 variable "instance_type" {
-    type = string
-    
+  type = string
 }
 
 variable "environment" {
-    type = string
-    
+  type = string
 }
 
-#variable "instance_count" {
-   # type = number
-  
-#}
-
-variable "associate_public_ip_addresspublic_ip" {
-   type = bool
-   default = true
+variable "associate_public_ip_address" {
+  type    = bool
+  default = true
 }
