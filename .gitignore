@@ -43,3 +43,7 @@ C:\Users\Sarthak\aws_with_terraform\environments\network\vpc\dev\.terraform.lock
 C:\Users\Sarthak\aws_with_terraform\environments\network\vpc\dev\.terraform
 C:\Users\Sarthak\aws_with_terraform\environments\docker-ec2\.terraform.lock.hcl
 C:\Users\Sarthak\aws_with_terraform\environments\docker-ec2\.terraforms
+C:\Users\Sarthak\aws_with_terraform\environments\aws-vpc-s3-endpoints-demo\network\.terraform.lock.hcl
+C:\Users\Sarthak\aws_with_terraform\environments\aws-vpc-s3-endpoints-demo\network\.terraform
+C:\Users\Sarthak\aws_with_terraform\environments\aws-vpc-s3-endpoints-demo\endpoints-demo\.terraform.lock.hclC:\Users\Sarthak\aws_with_terraform\environments\aws-vpc-s3-endpoints-demo\endpoints-demo\.terraform
+C:\Users\Sarthak\aws_with_terraform\environments\aws-vpc-s3-endpoints-demo\endpoints-demo\.terraform

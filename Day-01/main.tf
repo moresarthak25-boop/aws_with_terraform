@@ -13,7 +13,7 @@ provider "aws" {
 }
 
 resource "aws_instance" "example" {
-  count         = 2
+  count         = 1
   ami           = "ami-0fc046003f946a104"
   instance_type = "t3.micro"
   subnet_id     = "subnet-05d0f982fb214b988"
