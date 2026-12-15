@@ -47,3 +47,11 @@ C:\Users\Sarthak\aws_with_terraform\environments\aws-vpc-s3-endpoints-demo\netwo
 C:\Users\Sarthak\aws_with_terraform\environments\aws-vpc-s3-endpoints-demo\network\.terraform
 C:\Users\Sarthak\aws_with_terraform\environments\aws-vpc-s3-endpoints-demo\endpoints-demo\.terraform.lock.hclC:\Users\Sarthak\aws_with_terraform\environments\aws-vpc-s3-endpoints-demo\endpoints-demo\.terraform
 C:\Users\Sarthak\aws_with_terraform\environments\aws-vpc-s3-endpoints-demo\endpoints-demo\.terraform
+C:\Users\Sarthak\aws_with_terraform\environments\database\nosql\dynamodb\dev\.terraform.lock.hcl
+C:\Users\Sarthak\aws_with_terraform\environments\database\nosql\dynamodb\dev\.terraform
+C:\Users\Sarthak\aws_with_terraform\environments\database\sql\postgracesql\dev\.terraform.lock.hcl
+C:\Users\Sarthak\aws_with_terraform\environments\database\sql\postgracesql\dev\.terraform
+C:\Users\Sarthak\aws_with_terraform\environments\network\vpc\dev\.terraform
+C:\Users\Sarthak\aws_with_terraform\environments\network\vpc\dev\.terraform.lock.hcl
+C:\Users\Sarthak\aws_with_terraform\environments\iam\users\devlopers\dave\.terraform.lock.hcl
+C:\Users\Sarthak\aws_with_terraform\environments\iam\users\devlopers\dave\.terraform
